@@ -1,10 +1,12 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Hi%20I'm%20Nurullah&fontSize=35&textBg=false" width="100%" alt="Hi, I'm Nurullah" />
-</div>
+<h1 align="center">Hi, I'm Nurullah 👋</h1>
 
-Full-stack developer building web applications with **NestJS**, **React** and **PostgreSQL**.
+<p align="center">
+  Full-stack developer building web applications with <b>NestJS</b>, <b>React</b> and <b>PostgreSQL</b>.
+</p>
 
-📫 **Contact:** [nurullahan408@gmail.com](mailto:nurullahan408@gmail.com) [LinkedIn](https://linkedin.com/in/nur-ullah-al-nur)
+<p align="center">
+  <a href="mailto:nurullahan408@gmail.com"><img src="https://img.shields.io/badge/Email-nurullahan408%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -27,14 +29,8 @@ Full-stack developer building web applications with **NestJS**, **React** and **
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=flat&logo=docker&logoColor=white)
 
-## 📊 GitHub Activity
+## 📊 Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurullah408&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nurullah408&theme=tokyonight&hide_border=true" width="48%" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurullah408&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
-</picture>
